@@ -1,0 +1,7 @@
+streamlit==1.41.1
+yfinance==0.2.54
+pandas==2.2.3
+numpy==2.2.2
+scikit-learn==1.6.1
+xgboost==2.1.4
+plotly==6.0.0
